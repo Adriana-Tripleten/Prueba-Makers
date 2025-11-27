@@ -44,3 +44,4 @@ Se automatiza el formulario de login usando el usuario **standard_user**:
 - Usuario vacío → mensaje: **"Username is required"**
 - Password vacía → mensaje: **"Password is required"**
 
+Presentado por Adriana Andrade T.
