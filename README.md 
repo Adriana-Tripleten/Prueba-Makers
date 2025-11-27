@@ -1,0 +1,46 @@
+#SauceDemo – Smoke Test de Login (Selenium + Python + PyTest)
+
+Este repositorio contiene un conjunto de pruebas automatizadas básicas (Smoke Test) para validar el flujo de inicio de sesión en la aplicación web [SauceDemo](https://www.saucedemo.com).
+
+El objetivo principal es asegurar que las funcionalidades críticas del login funcionen correctamente.
+
+---
+
+##Tecnologías utilizadas
+
+- **Python 3**
+- **Selenium WebDriver**
+- **PyTest**
+- **Webdriver Manager**
+- **PyCharm**
+- **Page Object Model (POM) básico**
+
+
+##Estructura del proyecto
+project/
+│
+├── configuration.py # Configuraciones globales (URL base)
+├── data.py # Datos de prueba (credenciales, mensajes)
+├── sender_stand_request.py # Page Object del Login
+├── test_login.py # Pruebas automatizadas (Smoke Test)
+
+
+##Funcionalidad bajo prueba
+
+Se automatiza el formulario de login usando el usuario **standard_user**:
+
+### ✔ 1. Login exitoso
+- Usuario válido: `standard_user`
+- Password válida: `secret_sauce`
+- Resultado esperado: redirección a `/inventory.html`
+
+### ✔ 2. Login fallido por contraseña incorrecta
+- Usuario válido
+- Password incorrecta: `secret_secret`
+- Resultado esperado:
+  **"Epic sadface: Username and password do not match any user in this service"**
+
+### ✔ 3. Validación de campos obligatorios
+- Usuario vacío → mensaje: **"Username is required"**
+- Password vacía → mensaje: **"Password is required"**
+
